@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-learning-gap-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-learning-gap-check-hero-en-light.webp" width="100%" alt="Banner de dsh-learning-gap-check: a la izquierda, el nombre del plugin, dos líneas de valor y el pie; a la derecha, la fila 1 de un registro de brechas de competencia — puesto y competencia vacíos (LG-001), nivel requerido 4 menos nivel actual 2 da una brecha de 2 (LG-003), y un eje numérico de ejemplo marca el tramo de dos niveles; abajo, los cinco campos de cierre — acción, responsable, plazo, fecha de realización y estado — con el vocabulario de estados y el umbral de brecha sin configurar, por lo que ambos se informan en skipped; la nota inferior indica que una lista de diferencias vacía no es una aprobación">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-hero-en-light.webp" width="100%" alt="Banner de dsh-learning-gap-check: a la izquierda, el nombre del plugin, dos líneas de valor y el pie; a la derecha, la fila 1 de un registro de brechas de competencia — puesto y competencia vacíos (LG-001), nivel requerido 4 menos nivel actual 2 da una brecha de 2 (LG-003), y un eje numérico de ejemplo marca el tramo de dos niveles; abajo, los cinco campos de cierre — acción, responsable, plazo, fecha de realización y estado — con el vocabulario de estados y el umbral de brecha sin configurar, por lo que ambos se informan en skipped; la nota inferior indica que una lista de diferencias vacía no es una aprobación">
 </picture>
 
 # dsh-learning-gap-check
@@ -43,11 +43,11 @@ dsh plugin --profile <name> add dsh-learning-gap-check
 Expone al modelo una sola herramienta, `learning_gap_check`, y mantiene las siete reglas como datos en `rules/learning-gap-check.yaml`: sustituir el paquete de reglas sustituye el conjunto de reglas sin tocar TypeScript. Solo enumera diferencias literales entre el material y las cláusulas que citan las reglas; **no** decide si un empleado es competente, si una evaluación fue objetiva, si una acción funcionó, ni sustituye al revisor.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-learning-gap-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-learning-gap-check-flow-v5-light.svg" width="100%" alt="Estructura de dsh-learning-gap-check: el registro de la izquierda (JSON/YAML, cabecera y diez campos de muestra) entra en un bucle de dos carriles en el centro; seis puntos de control comprueban de forma independiente campos y niveles (LG-001/LG-002), la aritmética de la brecha (LG-003), el disparo del umbral (LG-004), la acción con responsable y plazo (LG-005), el orden de las fechas (LG-006) y el vocabulario de estados (LG-007); el centro indica brecha = requerido menos actual; a la derecha, los resultados forman los canales issues[] y skipped[] (un warn, dos skipped), pasan por buildView() y terminan en la revisión humana">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-flow-v5-light.svg" width="100%" alt="Estructura de dsh-learning-gap-check: el registro de la izquierda (JSON/YAML, cabecera y diez campos de muestra) entra en un bucle de dos carriles en el centro; seis puntos de control comprueban de forma independiente campos y niveles (LG-001/LG-002), la aritmética de la brecha (LG-003), el disparo del umbral (LG-004), la acción con responsable y plazo (LG-005), el orden de las fechas (LG-006) y el vocabulario de estados (LG-007); el centro indica brecha = requerido menos actual; a la derecha, los resultados forman los canales issues[] y skipped[] (un warn, dos skipped), pasan por buildView() y terminan en la revisión humana">
 </picture>
 
-![dsh-learning-gap-check: ejecución real de terminal](docs/assets/dsh-learning-gap-check-demo.gif)
+![dsh-learning-gap-check: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 

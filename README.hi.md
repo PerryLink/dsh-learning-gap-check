@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-learning-gap-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-learning-gap-check-hero-en-light.webp" width="100%" alt="dsh-learning-gap-check बैनर: बाईं ओर प्लगइन का नाम, मूल्य की दो पंक्तियाँ और फ़ुटर; दाईं ओर क्षमता-अंतराल रजिस्टर की पंक्ति 1 — पद और क्षमता खाली (LG-001), आवश्यक स्तर 4 में से वर्तमान स्तर 2 घटाने पर अंतराल 2 (LG-003), और एक नमूना संख्या-अक्ष दो-स्तरीय फैलाव दिखाता है; नीचे पाँच शृंखला-फ़ील्ड — उपाय, ज़िम्मेदार व्यक्ति, समय-सीमा, पूर्णता तिथि और स्थिति — जिनमें स्थिति शब्दावली और अंतराल सीमा कॉन्फ़िगर नहीं हैं, इसलिए दोनों skipped में दर्ज हैं; नीचे की टिप्पणी कहती है कि खाली issues सूची उत्तीर्णता नहीं है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-hero-en-light.webp" width="100%" alt="dsh-learning-gap-check बैनर: बाईं ओर प्लगइन का नाम, मूल्य की दो पंक्तियाँ और फ़ुटर; दाईं ओर क्षमता-अंतराल रजिस्टर की पंक्ति 1 — पद और क्षमता खाली (LG-001), आवश्यक स्तर 4 में से वर्तमान स्तर 2 घटाने पर अंतराल 2 (LG-003), और एक नमूना संख्या-अक्ष दो-स्तरीय फैलाव दिखाता है; नीचे पाँच शृंखला-फ़ील्ड — उपाय, ज़िम्मेदार व्यक्ति, समय-सीमा, पूर्णता तिथि और स्थिति — जिनमें स्थिति शब्दावली और अंतराल सीमा कॉन्फ़िगर नहीं हैं, इसलिए दोनों skipped में दर्ज हैं; नीचे की टिप्पणी कहती है कि खाली issues सूची उत्तीर्णता नहीं है">
 </picture>
 
 # dsh-learning-gap-check
@@ -43,11 +43,11 @@ dsh plugin --profile <name> add dsh-learning-gap-check
 यह मॉडल के सामने एक ही उपकरण रखता है, `learning_gap_check`, और सातों नियम `rules/learning-gap-check.yaml` में डेटा के रूप में रखता है: नियम-पैक बदलने से नियम-समुच्चय बदल जाता है, TypeScript छूने की ज़रूरत नहीं। यह केवल सामग्री और नियमों द्वारा उद्धृत धाराओं के बीच शाब्दिक अंतर बताता है; यह **तय नहीं करता** कि कोई कर्मचारी सक्षम है या नहीं, मूल्यांकन वस्तुनिष्ठ था या नहीं, उपाय कारगर हुआ या नहीं, और न ही समीक्षक का स्थान लेता है।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-learning-gap-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-learning-gap-check-flow-v5-light.svg" width="100%" alt="dsh-learning-gap-check संरचना: बाईं ओर का रजिस्टर (JSON/YAML, हेडर और दस नमूना फ़ील्ड) केंद्र में दो-लेन लूप में प्रवेश करता है; छह जाँच-बिंदु स्वतंत्र रूप से फ़ील्ड और स्तर (LG-001/LG-002), अंतराल गणना (LG-003), सीमा-ट्रिगर (LG-004), उपाय के साथ ज़िम्मेदार व्यक्ति और समय-सीमा (LG-005), तिथि-क्रम (LG-006) और स्थिति शब्दावली (LG-007) की जाँच करते हैं; केंद्र में अंतराल = आवश्यक घटा वर्तमान लिखा है; दाईं ओर परिणाम issues[] और skipped[] चैनल बनाते हैं (एक warn, दो skipped), buildView() से गुज़रते हैं और मानव समीक्षा पर रुकते हैं">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-flow-v5-light.svg" width="100%" alt="dsh-learning-gap-check संरचना: बाईं ओर का रजिस्टर (JSON/YAML, हेडर और दस नमूना फ़ील्ड) केंद्र में दो-लेन लूप में प्रवेश करता है; छह जाँच-बिंदु स्वतंत्र रूप से फ़ील्ड और स्तर (LG-001/LG-002), अंतराल गणना (LG-003), सीमा-ट्रिगर (LG-004), उपाय के साथ ज़िम्मेदार व्यक्ति और समय-सीमा (LG-005), तिथि-क्रम (LG-006) और स्थिति शब्दावली (LG-007) की जाँच करते हैं; केंद्र में अंतराल = आवश्यक घटा वर्तमान लिखा है; दाईं ओर परिणाम issues[] और skipped[] चैनल बनाते हैं (एक warn, दो skipped), buildView() से गुज़रते हैं और मानव समीक्षा पर रुकते हैं">
 </picture>
 
-![dsh-learning-gap-check का असली टर्मिनल रन](docs/assets/dsh-learning-gap-check-demo.gif)
+![dsh-learning-gap-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 

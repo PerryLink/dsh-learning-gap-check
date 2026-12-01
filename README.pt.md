@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-learning-gap-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-learning-gap-check-hero-en-light.webp" width="100%" alt="Banner do dsh-learning-gap-check: à esquerda, o nome do plugin, duas linhas de valor e o rodapé; à direita, a linha 1 de um registo de lacunas de competência — posto e competência vazios (LG-001), nível exigido 4 menos nível atual 2 dá uma lacuna de 2 (LG-003), e um eixo numérico de exemplo marca o intervalo de dois níveis; abaixo, os cinco campos de fecho — ação, responsável, prazo, data de conclusão e estado — com o vocabulário de estados e o limiar de lacuna por configurar, pelo que ambos são reportados em skipped; a nota inferior indica que uma lista de diferenças vazia não é uma aprovação">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-hero-en-light.webp" width="100%" alt="Banner do dsh-learning-gap-check: à esquerda, o nome do plugin, duas linhas de valor e o rodapé; à direita, a linha 1 de um registo de lacunas de competência — posto e competência vazios (LG-001), nível exigido 4 menos nível atual 2 dá uma lacuna de 2 (LG-003), e um eixo numérico de exemplo marca o intervalo de dois níveis; abaixo, os cinco campos de fecho — ação, responsável, prazo, data de conclusão e estado — com o vocabulário de estados e o limiar de lacuna por configurar, pelo que ambos são reportados em skipped; a nota inferior indica que uma lista de diferenças vazia não é uma aprovação">
 </picture>
 
 # dsh-learning-gap-check
@@ -43,11 +43,11 @@ O `dsh-learning-gap-check` lê um registro de lacunas de competência e plano de
 Expõe ao modelo uma única ferramenta, `learning_gap_check`, e mantém as sete regras como dados em `rules/learning-gap-check.yaml`: substituir o pacote de regras substitui o conjunto de regras sem tocar em TypeScript. Apenas lista diferenças literais entre o material e as cláusulas citadas pelas regras; **não** decide se um colaborador é competente, se uma avaliação foi objetiva, se uma ação funcionou, nem substitui o revisor.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-learning-gap-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-learning-gap-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-learning-gap-check: o registo à esquerda (JSON/YAML, cabeçalho e dez campos de amostra) entra num ciclo de duas faixas ao centro; seis pontos de controlo verificam de forma independente campos e níveis (LG-001/LG-002), a aritmética da lacuna (LG-003), o acionamento do limiar (LG-004), a ação com responsável e prazo (LG-005), a ordem das datas (LG-006) e o vocabulário de estados (LG-007); o centro indica lacuna = exigido menos atual; à direita, os resultados formam os canais issues[] e skipped[] (um warn, dois skipped), passam por buildView() e terminam na revisão humana">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-learning-gap-check: o registo à esquerda (JSON/YAML, cabeçalho e dez campos de amostra) entra num ciclo de duas faixas ao centro; seis pontos de controlo verificam de forma independente campos e níveis (LG-001/LG-002), a aritmética da lacuna (LG-003), o acionamento do limiar (LG-004), a ação com responsável e prazo (LG-005), a ordem das datas (LG-006) e o vocabulário de estados (LG-007); o centro indica lacuna = exigido menos atual; à direita, os resultados formam os canais issues[] e skipped[] (um warn, dois skipped), passam por buildView() e terminam na revisão humana">
 </picture>
 
-![dsh-learning-gap-check: execução real de terminal](docs/assets/dsh-learning-gap-check-demo.gif)
+![dsh-learning-gap-check: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-demo.gif)
 
 *Repetição animada de uma execução real registrada neste repositório.*
 

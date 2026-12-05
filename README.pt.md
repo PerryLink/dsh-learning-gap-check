@@ -11,7 +11,9 @@
 
 Um verificador do DeepSeek Harness para equipes de treinamento e recursos humanos: lê um registro JSON/YAML (cabeçalho do colaborador mais uma linha por competência), verifica a aritmética dos níveis, as ações de desenvolvimento, os responsáveis e os prazos contra um pacote de regras substituível, e devolve em qual linha, em qual coluna e qual é a diferença.
 
-Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Última verificação: DeepSeek Harness.
+
+Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Instalar](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 

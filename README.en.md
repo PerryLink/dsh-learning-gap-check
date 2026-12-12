@@ -7,13 +7,13 @@
 
 # dsh-learning-gap-check
 
-Current version `0.2.14`.
+Current version `0.2.15`.
 
 **Close the arithmetic and the loop on a competency-gap and development-plan register in one call — differences only, no verdicts.**
 
 A DeepSeek Harness checker for training and HR teams: read a JSON/YAML register (employee header plus one row per competency), check the level arithmetic, development actions, owners and deadlines against a replaceable rule pack, and return where the row, the column and the difference are.
 
-Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Last verified on DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 

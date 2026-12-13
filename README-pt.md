@@ -7,6 +7,8 @@
 
 # dsh-learning-gap-check
 
+Versão atual `0.2.18`.
+
 **Feche em uma única chamada a aritmética e o ciclo de um registro de lacunas de competência e plano de desenvolvimento: apenas diferenças, sem juízos.**
 
 Um verificador do DeepSeek Harness para equipes de treinamento e recursos humanos: lê um registro JSON/YAML (cabeçalho do colaborador mais uma linha por competência), verifica a aritmética dos níveis, as ações de desenvolvimento, os responsáveis e os prazos contra um pacote de regras substituível, e devolve em qual linha, em qual coluna e qual é a diferença.

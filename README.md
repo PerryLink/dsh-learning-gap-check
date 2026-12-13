@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-hero-zh-light.webp" width="100%" alt="dsh-learning-gap-check 配图：左列是插件名、两行价值句与页脚；右侧是一份能力差距台账的第 1 行——岗位与能力项两栏为空（LG-001），要求等级 4 减现有等级 2 得差距 2（LG-003），示例数值轴标出 2 与 4 之间差 2 级；下方是培养措施、责任人、完成期限、完成日期、状态五个闭环栏，其中状态词表与差距阈值未配置、两条进入 skipped；底注「空 issues 不等于通过」">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-tool-card-2026-12-13.png" width="100%" alt="dsh-learning-gap-check 真实工具结果卡片：DeepSeek Harness Web UI 中 learning_gap_check 工具调用展开后的输入参数与真实输出报告">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>learning_gap_check</code> 工具结果的真实渲染——输入是样例能力差距台账的绝对路径，输出是工具真实返回的 Markdown 核对报告（LG-001：第 1 行 position、competency 都为空，level warn；LG-004 未配置差距阈值、LG-007 未配置状态取值，两项列入未执行）。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-learning-gap-check
 
-当前版本 `0.2.18`。
+当前版本 `0.2.19`。
 
 **一次核完能力差距与培养计划台账的算术和闭环——只列差异，不下结论。**
 
@@ -378,6 +377,8 @@ tests/              vitest：共享套件 + 每规则成对夹具
 samples/quickstart/ 一键试跑样例
 scripts/            校验门禁与 README 配图脚本
 ```
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-learning-gap-check-tool-card-2026-12-13.png`：工具在 `samples/quickstart` 自带样例上的真实输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 插件是**数据驱动**的：`src/model.ts` 声明表格形状，共享套件提供读取与检查引擎，规则库声明每一条检查。配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow 骨架，SVG 手写），可重复执行；本插件无 UI 与基准数据，因此只产出深浅两版流程图。
 

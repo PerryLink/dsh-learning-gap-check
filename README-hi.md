@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-hero-en-light.webp" width="100%" alt="dsh-learning-gap-check बैनर: बाईं ओर प्लगइन का नाम, मूल्य की दो पंक्तियाँ और फ़ुटर; दाईं ओर क्षमता-अंतराल रजिस्टर की पंक्ति 1 — पद और क्षमता खाली (LG-001), आवश्यक स्तर 4 में से वर्तमान स्तर 2 घटाने पर अंतराल 2 (LG-003), और एक नमूना संख्या-अक्ष दो-स्तरीय फैलाव दिखाता है; नीचे पाँच शृंखला-फ़ील्ड — उपाय, ज़िम्मेदार व्यक्ति, समय-सीमा, पूर्णता तिथि और स्थिति — जिनमें स्थिति शब्दावली और अंतराल सीमा कॉन्फ़िगर नहीं हैं, इसलिए दोनों skipped में दर्ज हैं; नीचे की टिप्पणी कहती है कि खाली issues सूची उत्तीर्णता नहीं है">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-tool-card-2026-12-13.png" width="100%" alt="dsh-learning-gap-check का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में learning_gap_check कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और टूल की वास्तविक आउटपुट रिपोर्ट">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>learning_gap_check</code> टूल-परिणाम का Web UI रेंडर — इनपुट में नमूना क्षमता-अंतराल रजिस्टर का निरपेक्ष पाथ और आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट (LG-001: पंक्ति 1 में position और competency खाली, स्तर warn; LG-004 में अंतराल-सीमा कॉन्फ़िगर नहीं और LG-007 में स्थिति-शब्दावली नहीं — दोनों "नहीं चला" में)। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-learning-gap-check
 
-वर्तमान संस्करण `0.2.18`।
+वर्तमान संस्करण `0.2.19`।
 
 **एक ही कॉल में क्षमता-अंतराल और विकास-योजना रजिस्टर की गणना और शृंखला पूरी जाँचें — केवल अंतर, कोई निर्णय नहीं।**
 
@@ -378,6 +377,8 @@ tests/              vitest: साझा सूट + प्रति निय�
 samples/quickstart/ एक-कमांड वॉकथ्रू
 scripts/            गेट और README चित्र जनरेटर
 ```
+
+README का hero अब **वास्तविक टूल-परिणाम स्क्रीनशॉट** है, `docs/assets/dsh-learning-gap-check-tool-card-2026-12-13.png`: शामिल `samples/quickstart` नमूने पर टूल का वास्तविक आउटपुट `make-session.mjs` से होस्ट द्वारा सत्यापित v4 सत्र fixture बनाया गया, अलग `DSH_HOME` में DSH v0.3.0-rc.1 Web UI ने उसे रेंडर किया और Playwright से स्क्रीनशॉट लिया गया (2026-12-13; कैप्चर पाइपलाइन: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md))। पुराने प्रोग्रामेटिक hero, फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 प्लगइन **डेटा-चालित** है: `src/model.ts` तालिका का आकार घोषित करता है, साझा किट पाठक और जाँच इंजन देता है, और नियम-पैक हर जाँच घोषित करता है। README चित्र [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से उत्पन्न होते हैं (Pillow ढाँचा, हस्तलिखित SVG) और सुरक्षित रूप से दोबारा चलाए जा सकते हैं; UI और बेंचमार्क डेटा न होने से यह रेपो केवल हल्का/गहरा फ़्लो जोड़ा बनाता है।
 

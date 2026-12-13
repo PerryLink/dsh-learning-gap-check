@@ -16,5 +16,45 @@
     "gifSeconds": 4
   },
   "illustrative": true,
-  "illustrativeNote": "Images are illustrative mockups rendered from real command output, not screenshots."
+  "illustrativeNote": "Images under docs/assets labelled illustrative are mockups rendered from real command output. The hero image is now a REAL tool-result-card screenshot captured by the toolview pipeline (00-live/fleet-2026-12-13/assets/toolview-capture/README.md): a fixture session built from the tool's real output, rendered by the live DSH v0.3.0-rc.1 Web UI and captured with Playwright.",
+  "realCaptures": [
+    {
+      "path": "docs/assets/dsh-learning-gap-check-tool-card-2026-12-13.png",
+      "kind": "tool-result-card",
+      "real": true,
+      "illustrative": false,
+      "dsh_version": "dsh-v0.3.0-rc.1",
+      "captured_at": "2026-12-13T12:33:13.481Z",
+      "viewport": "1440x900",
+      "browser": "Chromium headless 149.0.7827.55 via Playwright 1.61.1 (--no-sandbox)",
+      "session_id": "toolview-learning-gap-20261213",
+      "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-k/toolview-learning-gap-20261213/session.v4.jsonl",
+      "tool": "learning_gap_check",
+      "spec_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-k/spec-dsh-learning-gap-check.json",
+      "session_builder": "make-session.mjs (validate via shipped v4 reader restoreReleasedV4Artifact, then write session.v4.jsonl under an isolated DSH_HOME)",
+      "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-k/scripts/capture-real-v3.mjs <token-url-file> toolview-learning-gap-20261213 learning_gap_check docs/assets/dsh-learning-gap-check-tool-card-2026-12-13.png capture-facts.json",
+      "pipeline_doc": "00-live/fleet-2026-12-13/assets/toolview-capture/README.md",
+      "selectors": {
+        "tool_card": "[data-tool=\"learning_gap_check\"]",
+        "card_state_ok": "[data-tool=\"learning_gap_check\"][data-state=\"ok\"]",
+        "expand_turn_process": "button[data-turn-process]",
+        "expand_tool_group": "button[data-process-activity=\"tools\"]",
+        "expand_card": "[data-tool=\"learning_gap_check\"] [data-disclosure-row]"
+      },
+      "assertions": [
+        "the fixture session declares exactly 1 tool call; the capture targets its single [data-tool=\"learning_gap_check\"] card",
+        "card data-state == \"ok\" (data-variant \"others\")",
+        "card innerText contains \"learning_gap_check\" and the absolute sample path",
+        "output section is the tool's real render() text, starting with \"# dsh-learning-gap-check 检查结果\"",
+        "output contains \"统计：错误 0 · 提示 1 · 参考 0\", \"## 差异明细\" and \"### warn（1 条）\"",
+        "output contains \"`LG-001` [第1行 · 字段 position] 第 1 行 position、competency 都为空\" and the 未执行的检查 section naming LG-004 and LG-007",
+        "zero page errors; viewport 1440x900; PNG ≤ 400 KB"
+      ],
+      "image_sha256": "f388f98f51f64f974e09c5cf9502a58a8e1550a02240c3feb8f4c494443d8b9f",
+      "image_bytes": 103383,
+      "alt": "dsh-learning-gap-check real tool-result card: the learning_gap_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real output report",
+      "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the learning_gap_check tool result from a fixture session built with the plugin's real output on samples/quickstart/input/LG-001-unsafe.json (1 warn: LG-001 empty position / competency on row 1; LG-004 has no gap threshold and LG-007 no status vocabulary, so both are skipped). Not a mockup."
+    }
+  ],
+  "heroRealCapture": "docs/assets/dsh-learning-gap-check-tool-card-2026-12-13.png"
 }

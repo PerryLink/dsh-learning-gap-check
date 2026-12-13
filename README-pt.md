@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-hero-en-light.webp" width="100%" alt="Banner do dsh-learning-gap-check: à esquerda, o nome do plugin, duas linhas de valor e o rodapé; à direita, a linha 1 de um registo de lacunas de competência — posto e competência vazios (LG-001), nível exigido 4 menos nível atual 2 dá uma lacuna de 2 (LG-003), e um eixo numérico de exemplo marca o intervalo de dois níveis; abaixo, os cinco campos de fecho — ação, responsável, prazo, data de conclusão e estado — com o vocabulário de estados e o limiar de lacuna por configurar, pelo que ambos são reportados em skipped; a nota inferior indica que uma lista de diferenças vazia não é uma aprovação">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-tool-card-2026-12-13.png" width="100%" alt="Cartão real do resultado de dsh-learning-gap-check: a chamada learning_gap_check expandida na interface web do DeepSeek Harness, com os argumentos de entrada e o relatório de saída real">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): renderização da interface web do resultado de <code>learning_gap_check</code> — o caminho absoluto do registo de lacunas de capacidade de amostra como entrada e o relatório Markdown real da ferramenta como saída (LG-001: a linha 1 tem position e competency vazios, nível warn; LG-004 não tem limite de lacuna e LG-007 não tem vocabulário de estado configurado, ambas aparecem como não executadas). A sessão é um fixture construído a partir da saída real da ferramenta e carregado pelo host, não um mockup.</sub>
 
 # dsh-learning-gap-check
 
-Versão atual `0.2.18`.
+Versão atual `0.2.19`.
 
 **Feche em uma única chamada a aritmética e o ciclo de um registro de lacunas de competência e plano de desenvolvimento: apenas diferenças, sem juízos.**
 
@@ -378,6 +377,8 @@ tests/              vitest: suíte compartilhada + fixtures pareados por regra
 samples/quickstart/ roteiro de um único comando
 scripts/            portões de validação e gerador de imagens do README
 ```
+
+O hero do README é agora uma **captura real do cartão de resultado da ferramenta**, `docs/assets/dsh-learning-gap-check-tool-card-2026-12-13.png`: a saída real da ferramenta sobre a amostra incluída em `samples/quickstart` foi transformada por `make-session.mjs` numa sessão fixture v4 validada pelo host, renderizada pela interface web do DSH v0.3.0-rc.1 num `DSH_HOME` isolado e capturada com Playwright (2026-12-13; pipeline de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). Os banners hero antigos gerados, o diagrama de fluxo e as imagens de demonstração permanecem em `docs/assets/` para ligações externas.
 
 O plugin é **orientado a dados**: `src/model.ts` declara a forma da tabela, o kit compartilhado fornece o leitor e o motor, e o pacote de regras declara cada verificação. As imagens do README são geradas por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (esqueleto Pillow, SVG escrito à mão) e podem ser reexecutadas sem risco; sem UI nem dados de benchmark este repo produz apenas o par de fluxo claro/escuro.
 

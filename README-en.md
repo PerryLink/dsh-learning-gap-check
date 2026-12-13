@@ -7,7 +7,7 @@
 
 # dsh-learning-gap-check
 
-Current version `0.2.17`.
+Current version `0.2.18`.
 
 **Close the arithmetic and the loop on a competency-gap and development-plan register in one call — differences only, no verdicts.**
 
@@ -134,9 +134,9 @@ This check is also offered as one item of the "Teaching and Review Suite": searc
 
 ### Examples
 
-![dsh-learning-gap-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-demo.gif)
+![dsh-learning-gap-check: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 Below is one real issue excerpted from `reportJson`, produced from the `LG-001` test fixture:
 

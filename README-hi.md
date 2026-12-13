@@ -47,9 +47,9 @@ dsh plugin --profile <name> add dsh-learning-gap-check
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-flow-v5-light.svg" width="100%" alt="dsh-learning-gap-check संरचना: बाईं ओर का रजिस्टर (JSON/YAML, हेडर और दस नमूना फ़ील्ड) केंद्र में दो-लेन लूप में प्रवेश करता है; छह जाँच-बिंदु स्वतंत्र रूप से फ़ील्ड और स्तर (LG-001/LG-002), अंतराल गणना (LG-003), सीमा-ट्रिगर (LG-004), उपाय के साथ ज़िम्मेदार व्यक्ति और समय-सीमा (LG-005), तिथि-क्रम (LG-006) और स्थिति शब्दावली (LG-007) की जाँच करते हैं; केंद्र में अंतराल = आवश्यक घटा वर्तमान लिखा है; दाईं ओर परिणाम issues[] और skipped[] चैनल बनाते हैं (एक warn, दो skipped), buildView() से गुज़रते हैं और मानव समीक्षा पर रुकते हैं">
 </picture>
 
-![dsh-learning-gap-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-demo.gif)
+![dsh-learning-gap-check का इलस्ट्रेटिव टर्मिनल-आउटपुट रेंडर](https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-demo.gif)
 
-*इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
+*इलस्ट्रेटिव मॉकअप: इस रिपॉज़िटरी में असली कमांड आउटपुट से रेंडर किए गए एनिमेटेड फ़्रेम (स्क्रीनशॉट नहीं)।*
 
 ## तीन चरणों में शुरुआत
 

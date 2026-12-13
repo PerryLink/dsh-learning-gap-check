@@ -7,7 +7,7 @@
 
 # dsh-learning-gap-check
 
-当前版本 `0.2.17`。
+当前版本 `0.2.18`。
 
 **一次核完能力差距与培养计划台账的算术和闭环——只列差异，不下结论。**
 
@@ -40,9 +40,9 @@ dsh plugin --profile <name> add dsh-learning-gap-check
 
 ## 它是什么
 
-![dsh-learning-gap-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-demo.gif)
+![dsh-learning-gap-check 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-learning-gap-check/main/docs/assets/dsh-learning-gap-check-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-learning-gap-check` 读取一份能力差距与培养计划台账——员工表头加每项能力一行——并核对这份台账自身的算术与闭环：每项差距是否写明岗位与能力项、现有等级是否可解析为数值、差距是否等于要求等级减现有等级、超过你配置阈值的差距是否填写培养措施、培养措施是否写明责任人与完成期限、完成日期是否不晚于完成期限、培养状态是否取自本机构口径。
 

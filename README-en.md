@@ -6,7 +6,7 @@
 
 # dsh-learning-gap-check
 
-Current version `0.2.19`.
+Current version `0.2.20`.
 
 **Close the arithmetic and the loop on a competency-gap and development-plan register in one call — differences only, no verdicts.**
 

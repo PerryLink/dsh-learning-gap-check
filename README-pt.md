@@ -6,7 +6,7 @@
 
 # dsh-learning-gap-check
 
-Versão atual `0.2.19`.
+Versão atual `0.2.20`.
 
 **Feche em uma única chamada a aritmética e o ciclo de um registro de lacunas de competência e plano de desenvolvimento: apenas diferenças, sem juízos.**
 

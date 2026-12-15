@@ -72,8 +72,8 @@ rules:
     params:
         check:
           kind: number
-          field: actualLevel
-          fix: 现有等级应填写数字；本条只核对可解析性，不判断评估是否客观
+          fields: [requiredLevel, actualLevel]
+          fix: 要求等级与现有等级应填写数字；本条只核对可解析性，不判断评估是否客观
     note: >-
       两个等级只有可解析，差距才算得出来。本次未取得明文条号，故封顶 warn。
       ⚠️ 本条**假定等级以数字表示**：若本机构使用字母等级（A/B/C 或「熟练／掌握／了解」），

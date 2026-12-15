@@ -212,6 +212,8 @@ Los datos de las reglas están separados del código: cada regla lleva `document
 
 La trazabilidad de las citas la ejecuta a máquina `scripts/check-citations.mjs`: busca cada extracto en el registro de verificación, y `rules/citations-baseline.json` registra los segmentos aún no trazables (hoy vacío); la línea base solo puede reducirse. Esta pasada no pudo obtener el texto literal de las cláusulas, así que el paquete lo dice en el propio campo `excerpt` y mantiene cada regla en `warn` o `info`.
 
+- **Los informes incluyen avisos de lectura** — la salida de la herramienta también trae un campo `warnings` (en la vista y en `reportJson`) con avisos no fatales al leer el material (columnas desconocidas, fechas y horas ilegibles, campos ausentes, etc.); es un arreglo vacío si no hay ninguno.
+
 ## Configuración
 
 Todos los parámetros ajustables son campos Schemastery de `src/config.ts`, modificables desde `cordis.yml` sin tocar código; los umbrales por regla están en el paquete de reglas bajo `rules/`.
@@ -333,7 +335,7 @@ Evidencia estática: `src/index.ts:76-140` solo llama a `ctx.tools.register` y d
 
 | Superficie | Estado |
 |---|---|
-| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.3.0` y el host lo aplica desde 0.2.1 |
+| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` y el host lo aplica desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sin código nativo, sin red, sin llamada al modelo) |
 | Modo de herramienta | Funciona en `native` y `ptc`; para llamadas repetidas en una sesión, `ptc` paga el coste del esquema una sola vez |

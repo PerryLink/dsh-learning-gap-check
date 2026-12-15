@@ -212,6 +212,8 @@ Os dados das regras estão separados do código: cada regra traz `document` / `n
 
 A rastreabilidade das citações é executada à máquina por `scripts/check-citations.mjs`: procura cada trecho no registo de verificação, e `rules/citations-baseline.json` regista os segmentos ainda não rastreáveis (hoje vazio); a linha de base só pode encolher. Esta passagem não conseguiu obter o texto literal das cláusulas, por isso o pacote diz isso no próprio campo `excerpt` e mantém cada regra em `warn` ou `info`.
 
+- **Os relatórios trazem avisos de leitura** — a saída da ferramenta inclui também um campo `warnings` (na vista e em `reportJson`) com avisos não fatais ao ler o material (colunas desconhecidas, datas/horas ilegíveis, campos em falta, etc.); é um vetor vazio quando não há avisos.
+
 ## Configuração
 
 Todos os parâmetros ajustáveis são campos Schemastery de `src/config.ts`, alteráveis pelo `cordis.yml` sem tocar no código; os limites por regra ficam no pacote de regras sob `rules/`.
@@ -333,7 +335,7 @@ Evidência estática: `src/index.ts:76-140` apenas chama `ctx.tools.register` e 
 
 | Superfície | Estado |
 |---|---|
-| Harness | Faixa de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificada para aceitar tanto `0.2.0-rc.2` quanto `0.2.1-rc.2`. `engines.dsh` é declarado como `>=0.2.1-0 <0.3.0` e o host o aplica desde 0.2.1 |
+| Harness | Faixa de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificada para aceitar tanto `0.2.0-rc.2` quanto `0.2.1-rc.2`. `engines.dsh` é declarado como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` e o host o aplica desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sem código nativo, sem rede, sem chamada de modelo) |
 | Modo de ferramenta | Funciona em `native` e `ptc`; para chamadas repetidas numa sessão, o `ptc` paga o custo do esquema uma vez |

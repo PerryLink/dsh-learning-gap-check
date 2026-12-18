@@ -6,18 +6,18 @@
 
 # dsh-learning-gap-check
 
-वर्तमान संस्करण `0.2.20`।
+वर्तमान संस्करण `0.2.21`।
 
 **एक ही कॉल में क्षमता-अंतराल और विकास-योजना रजिस्टर की गणना और शृंखला पूरी जाँचें — केवल अंतर, कोई निर्णय नहीं।**
 
 प्रशिक्षण और मानव संसाधन टीमों के लिए DeepSeek Harness जाँचकर्ता: JSON/YAML रजिस्टर (कर्मचारी हेडर और प्रत्येक क्षमता की एक पंक्ति) पढ़ता है, बदले जा सकने वाले नियम-पैक के अनुसार स्तरों की गणना, विकास उपाय, ज़िम्मेदार व्यक्ति और समय-सीमा जाँचता है, और बताता है कि कौन-सी पंक्ति, कौन-सा कॉलम और क्या अंतर है।
 
-अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [इंस्टॉल](#तीन-चरणों-में-शुरुआत) · [कॉन्फ़िगरेशन](#कॉन्फ़िगरेशन) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
-[![DSH](https://img.shields.io/badge/DSH-%E2%89%A50.2.1%20%3C0.3.0-4B67B4?style=flat-square&labelColor=2B3245)](#संगतता)
+[![DSH](https://img.shields.io/badge/DSH-%E2%89%A50.2.1%20%3C0.4.0-4B67B4?style=flat-square&labelColor=2B3245)](#संगतता)
 [![npm](https://img.shields.io/npm/v/dsh-learning-gap-check?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-learning-gap-check)
 [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-learning-gap-check/ci.yml?branch=main&label=CI&style=flat-square&labelColor=2B3245)](https://github.com/PerryLink/dsh-learning-gap-check/actions/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/node-%5E22.19%20%7C%7C%20%3E%3D24-339933?style=flat-square&labelColor=2B3245)](#संगतता)

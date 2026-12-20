@@ -6,7 +6,7 @@
 
 # dsh-learning-gap-check
 
-Versión actual `0.2.21`.
+Versión actual `0.2.22`.
 
 **Cierra en una sola llamada la aritmética y el bucle de un registro de brechas de competencia y plan de desarrollo: solo diferencias, sin dictámenes.**
 

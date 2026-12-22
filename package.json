@@ -1,6 +1,6 @@
 {
   "name": "dsh-learning-gap-check",
-  "version": "0.2.23",
+  "version": "0.2.24",
   "description": "面向培训与人力资源的 DeepSeek Harness 纯本地核查插件：按规则库核对能力差距与培养计划台账的等级差算术、培养措施、责任人与完成期限闭环，输出逐行复核差异清单。",
   "type": "module",
   "main": "lib/index.mjs",

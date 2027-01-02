@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Learning gap check",
-    "description": "Close the arithmetic and the loop on a competency-gap and development-plan register in one call — differences only, no verdicts."
+    "description": "Close the arithmetic and the loop on a competency-gap and development-plan register in one call — differences only, no verdicts.",
+    "detail": "docs/MARKET-en.md"
   }
 }
